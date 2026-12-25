@@ -29,9 +29,9 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><h3>▶&nbsp; One click to the game</h3>Open the app, see what's on, press OK. No channel lists, no guide to scroll, no guessing which "Sports 4" has it.</td>
-<td width="33%" valign="top"><h3>✓&nbsp; Streams tested for you</h3>A background checker tries the streams for your games before you do. You start on the highest quality that works, and dead ones are skipped.</td>
-<td width="33%" valign="top"><h3>◆&nbsp; Made to be looked at</h3>Full-screen game photos, team colours and smooth motion. Built for the big screen and a simple remote.</td>
+<td width="33%" valign="top"><h3>One click to the game</h3>Open the app, see what's on, press OK. No channel lists, no guide to scroll, no guessing which "Sports 4" has it.</td>
+<td width="33%" valign="top"><h3>Streams tested for you</h3>A background checker tries the streams for your games before you do. You start on the highest quality that works, and dead ones are skipped.</td>
+<td width="33%" valign="top"><h3>Made to be looked at</h3>Full-screen game photos, team colours and smooth motion. Built for the big screen and a simple remote.</td>
 </tr>
 </table>
 
