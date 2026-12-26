@@ -3,9 +3,9 @@
 <h1 align="center">The one-click sports streamer for Android TV</h1>
 
 <p align="center">
-  Scorio TV is a standalone app built for one thing: <b>watching sports.</b><br>
-  It finds the channels showing your game, tests the streams in the background<br>
-  and starts the best one that works. One click, no channel hunting.
+  <b>Your first click opens the best working channel, at the highest resolution.</b><br>
+  Scorio TV checks your streams in the background, so you don't have to.<br>
+  A beautiful, standalone sports app, built native for Android TV.
 </p>
 
 <p align="center">
@@ -29,9 +29,9 @@
 
 <table>
 <tr>
+<td width="33%" valign="top"><h3>Streams checked for you</h3>The background stream checker opens your game's channels before you do. Dead ones are out, and the sharpest one that works is ready.</td>
 <td width="33%" valign="top"><h3>One click to the game</h3>Open the app, see what's on, press OK. No channel lists, no guide to scroll, no guessing which "Sports 4" has it.</td>
-<td width="33%" valign="top"><h3>Streams tested for you</h3>A background checker tries the streams for your games before you do. You start on the highest quality that works, and dead ones are skipped.</td>
-<td width="33%" valign="top"><h3>Made to be looked at</h3>Full-screen game photos, team colours and smooth motion. Built for the big screen and a simple remote.</td>
+<td width="33%" valign="top"><h3>Beautiful, and native</h3>Full-screen game photos, team colours and smooth animations. Built from scratch for Android TV and a simple remote, not a stretched phone app.</td>
 </tr>
 </table>
 
@@ -41,7 +41,8 @@
 | --- | --- | --- |
 | **You start from** | Thousands of channels | Tonight's games |
 | **Finding the game** | Search the guide yourself | Matched to its channels for you |
-| **Picking a stream** | Try them one by one | Already tested, best quality first |
+| **Picking a stream** | Try them one by one | Already checked, highest resolution first |
+| **Dead channels** | You find out by clicking | Ruled out before you click |
 | **If it drops** | Back to the list | Moves to the next one by itself |
 | **Scores and stats** | On your phone | Beside the picture |
 
@@ -63,20 +64,34 @@
 
 ## Features
 
-### Your games, front and centre
-Your teams first, then the biggest games on. Live scores, live clocks, and Watch already under your thumb.
+### The stream checker: your first click is the right one
+Most players make you hunt: click, black screen, back, click, blurry, back. Scorio TV does the hunting before you press play.
 
-<img src="images/home.webp" alt="Home screen" width="100%">
+1. **Finds** the channels showing your game, from your own list and guide.
+2. **Checks** them in the background: does it play, how sharp is it, how smooth is it.
+3. **Starts** the working one with the highest resolution when you press Watch.
+4. **Keeps you watching.** If it drops mid-game, the next one takes over.
 
-### The right channel, at its best
-Scorio TV reads your channel list and guide and works out which channels have the game. The background checker then opens those streams, measures resolution and frame rate, and crosses out the dead ones. Press Watch and you're on the best one. If it drops mid-game, the next one takes over.
+Every channel it checked shows its real resolution and frame rate, so you can always pick another yourself.
 
 <img src="images/channels.webp" alt="Choosing a channel for a game" width="100%">
+
+### A home screen worth sitting down for
+A big picture for every featured game, your teams first, live scores and clocks. Everything glides: cards, pages, panels, menus. It's native Android TV through and through, made for the big screen and five buttons on a remote.
+
+<img src="images/home.webp" alt="Home screen" width="100%">
 
 ### Stats beside the game
 Press left while you watch. Plays, stats and lineups slide in, and the picture keeps playing. Press up to jump to another live game.
 
 <img src="images/player.webp" alt="Stats panel beside the game" width="100%">
+
+### Formula 1, like the pit wall
+Open the panel during a race: every gap, sector, tyre and stop, live beside the picture. Below it, the cars moving round the track and race control's messages.
+
+<img src="images/f1.webp" alt="Live Formula 1 timing beside the race" width="100%">
+
+<img src="images/f1-map.webp" alt="Track map and race control" width="100%">
 
 ### A beautiful page for every game
 Form, leaders, lineups, drives, shot maps, standings and more, before, during and after.
@@ -87,6 +102,11 @@ Form, leaders, lineups, drives, shot maps, standings and more, before, during an
 Yesterday's results, today's games and what's next, in your time zone.
 
 <img src="images/schedule.webp" alt="Schedule" width="100%">
+
+### Brackets that fill themselves in
+Playoffs and cups from the first round to the final, with scores, seeds and start times.
+
+<img src="images/bracket.webp" alt="College Football Playoff bracket" width="100%">
 
 ### Every league, one look
 <table>
@@ -110,6 +130,7 @@ Scan the code on the TV and type your source on your phone. It works on your hom
 - **Up to 4K**, if your source and TV have it
 - **Live games on your TV's home screen**
 - **Lite mode** for older boxes
+- **Free**, no ads, no account
 - **Updates itself** when a new version is out
 
 <br>
@@ -125,13 +146,7 @@ New versions show up in the app. No need to do this again.
 
 ## Devices
 
-| Device | |
-| --- | --- |
-| NVIDIA Shield TV | ✅ Best tested |
-| Android TV and Google TV, Android 9 or newer | ✅ Should work |
-| Older Fire TV sticks and Cubes (Fire OS 7 and 8) | ⚠️ Not tested yet |
-| Newest Fire TV sticks (Vega OS) | ❌ Can't install Android apps |
-| Phones and tablets | ❌ TV only |
+Any **Android TV** or **Google TV** device with Android 9 or newer. Built and tested on the **NVIDIA Shield TV**.
 
 ## Questions
 
@@ -151,4 +166,4 @@ New versions show up in the app. No need to do this again.
 
 <sub>This is a beta: things can break or change. Scorio TV is free for personal use; all rights reserved. Team, league and channel names and logos belong to their owners and are shown only to identify them. Scorio TV isn't affiliated with or endorsed by any league, team, broadcaster, data service or device maker.</sub>
 
-<sub>Screenshots are the real app with demonstration channels and stock photos by Tim Mossholder, Muyuan Ma, Mario Klassen and Isaac Maffeis on <a href="https://unsplash.com">Unsplash</a>.</sub>
+<sub>Screenshots are the real app with demonstration channels, some saved race data, and stock photos by Tim Mossholder, Muyuan Ma, Mario Klassen and Isaac Maffeis on <a href="https://unsplash.com">Unsplash</a>.</sub>
