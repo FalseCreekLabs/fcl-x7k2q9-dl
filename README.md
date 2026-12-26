@@ -86,8 +86,13 @@ Press left while you watch. Plays, stats and lineups slide in, and the picture k
 
 <img src="images/player.webp" alt="Stats panel beside the game" width="100%">
 
+### Never miss the big moment
+Watching football when the hockey game goes to overtime? A small card tells you. Press OK and you're there. You also get goals and finals from your teams, and a card when a game you're waiting for starts.
+
+<img src="images/alert.webp" alt="An overtime alert over a live game" width="100%">
+
 ### Formula 1, like the pit wall
-Open the panel during a race: every gap, sector, tyre and stop, live beside the picture. Below it, the cars moving round the track and race control's messages.
+Press up to switch camera: the main feed or any onboard your source has. Open the panel during a race: every gap, sector, tyre and stop, live beside the picture. Below it, the cars moving round the track and race control's messages.
 
 <img src="images/f1.webp" alt="Live Formula 1 timing beside the race" width="100%">
 
@@ -125,7 +130,7 @@ Scan the code on the TV and type your source on your phone. It works on your hom
 
 ### And also
 - **Hide scores**, for games you'll watch later
-- **Reminders** when your game starts
+- **Reminders**, even while you're in another app
 - **Replays**, if your source keeps them
 - **Up to 4K**, if your source and TV have it
 - **Live games on your TV's home screen**
@@ -166,4 +171,4 @@ Any **Android TV** or **Google TV** device with Android 9 or newer. Built and te
 
 <sub>This is a beta: things can break or change. Scorio TV is free for personal use; all rights reserved. Team, league and channel names and logos belong to their owners and are shown only to identify them. Scorio TV isn't affiliated with or endorsed by any league, team, broadcaster, data service or device maker.</sub>
 
-<sub>Screenshots are the real app with demonstration channels, some saved race data, and stock photos by Tim Mossholder, Muyuan Ma, Mario Klassen and Isaac Maffeis on <a href="https://unsplash.com">Unsplash</a>.</sub>
+<sub>Screenshots are the real app with demonstration channels, some saved race data, stock video from <a href="https://mixkit.co">Mixkit</a>, and stock photos by Tim Mossholder, Muyuan Ma, Mario Klassen and Isaac Maffeis on <a href="https://unsplash.com">Unsplash</a>.</sub>
