@@ -45,6 +45,7 @@
 | **Dead channels** | You find out by clicking | Ruled out before you click |
 | **If it drops** | Back to the list | Moves to the next one by itself |
 | **Scores and stats** | On your phone | Beside the picture |
+| **Missed the game** | Dig through the guide for it | Press Replay |
 
 <br>
 
@@ -91,6 +92,13 @@ Watching football when the hockey game goes to overtime? A small card tells you.
 
 <img src="images/alert.webp" alt="An overtime alert over a live game" width="100%">
 
+### Missed it? Watch the full game
+When a game is over, press Replay. Scorio TV finds the recording in your own source, opens it around the start of the game, and lets you pause, skip and jump along the timeline. Turn on Hide scores and the result stays a surprise.
+
+<img src="images/replay.webp" alt="Watching a finished game from the start" width="100%">
+
+Replays need a source that keeps past broadcasts (catch-up). How far back they go is up to the source.
+
 ### Formula 1, like the pit wall
 Press up to switch camera: the main feed or any onboard your source has. Open the panel during a race: every gap, sector, tyre and stop, live beside the picture. Below it, the cars moving round the track and race control's messages.
 
@@ -131,7 +139,6 @@ Scan the code on the TV and type your source on your phone. It works on your hom
 ### And also
 - **Hide scores**, for games you'll watch later
 - **Reminders**, even while you're in another app
-- **Replays**, if your source keeps them
 - **Up to 4K**, if your source and TV have it
 - **Live games on your TV's home screen**
 - **Lite mode** for older boxes
